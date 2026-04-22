@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_accent">#6200EE</color>
+    <color name="primary_dark_accent">#3700B3</color>
+    <color name="color_secondary">#03DAC6</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_main">#212121</color>
+    <color name="text_muted">#757575</color>
+    <color name="rating_gold">#FFD700</color>
+    <color name="white">#FFFFFF</color>
+</resources>
